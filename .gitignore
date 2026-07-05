@@ -146,9 +146,6 @@ android/release/
 android/assets/GameSettings.json
 android/assets/FasterUIDevSettings.json
 android/assets/ModListCache.json
-android/assets/lasterror.txt
-android/assets/fonts/
-android/assets/maps/
 android/assets/mods/
 android/assets/MultiplayerGames/
 android/assets/music/
@@ -159,7 +156,6 @@ android/assets/scenarios/
 lasterror.txt
 GameSettings.json
 ModListCache.json
-fonts/
 maps/
 mods/
 MultiplayerGames/
